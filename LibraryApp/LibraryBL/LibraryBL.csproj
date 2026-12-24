@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net9.0</TargetFramework>
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+	</PropertyGroup>
+
+	<ItemGroup>
+	  <Compile Remove="App.xaml.cs" />
+	  <Compile Remove="AssemblyInfo.cs" />
+	  <Compile Remove="MainWindow.xaml.cs" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <None Remove="App.xaml" />
+	  <None Remove="MainWindow.xaml" />
+	</ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\LibraryDAL\LibraryDAL.csproj" />
+    <ProjectReference Include="..\LibraryEntities\LibraryEntities.csproj" />
+  </ItemGroup>
+
+</Project>
